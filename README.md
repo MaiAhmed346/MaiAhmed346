@@ -26,5 +26,7 @@ With 6+ years of experience bridging enterprise system integration and modern te
 📫 Connect With Me
 
 • Email: maikamal346@gmail.com
+
 • LinkedIn: Mai Ahmed www.linkedin.com/in/mai-kamal-a47619156
+
 • Status: Open to **QA Engineer (Manual & Automation), Integration Testing (SIT/UAT), and SDET** roles in the ** KSA, UAE & GCC** (available for immediate relocation).
